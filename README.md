@@ -5,6 +5,7 @@ An Android app communicates with a Tiva C microcontroller over Bluetooth to cont
 | Submission | Contents |
 | --- | --- |
 | [Demo video](demo/Embedded_video.mp4) | Download the MP4 using **View raw** if GitHub does not show a player. |
+| [Download SmartHome.apk](https://github.com/alyy-eldakakk/CSE322-Smart-Home/raw/refs/heads/main/apk/SmartHome.apk) | Android app for ARM64 devices (94.1 MiB) |
 | [Flutter app](flutter_app/) | Dart source, Android project and Bluetooth service |
 | [Tiva C firmware](firmware/) | Embedded C and IAR workspace for the TM4C123GH6PM |
 | [Project report](report/Home_Appliances_Control.pdf) | Home Appliances Control (PDF) |
